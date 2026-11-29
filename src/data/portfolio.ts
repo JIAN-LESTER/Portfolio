@@ -53,6 +53,7 @@ export const portfolioData: PortfolioData = {
                 'A Cross-Platform Inquiry Assistant for CMU-OASP using AI-powered data retrieval.',
             image: '/images/projects/oasp-assist-thumbnail.webp',
             imageAlt: 'OASP Assist inquiry dashboard preview',
+            live: 'https://cmu-oasp-assist.web.app/',
             description:
                 'Developed a cross-platform Flutter inquiry assistant that answers student inquiries using AI-powered data retrieval. Implemented a RAG workflow by converting knowledge-base content into embeddings, storing and searching them in Pinecone, and generating contextual responses through Gemini. Firebase services provide authentication, real-time data, and backend logic.',
             stack: [
@@ -74,6 +75,7 @@ export const portfolioData: PortfolioData = {
                 'A ticketing platform with in-app voice and video calls for support teams.',
             image: '/images/projects/ticket-hub-thumbnail.webp',
             imageAlt: 'Ticket Hub support workspace preview',
+            live: 'https://ticket-hub-plum.vercel.app/',
             description:
                 'Built a ticket management system for tracking requests, coordinating responses, and resolving support issues. Integrated WebRTC calls so users and support staff can discuss tickets directly in the app.',
             stack: ['Java', 'Spring Boot', 'Next.js', 'WebRTC', 'PostgreSQL', 'Docker'],
@@ -100,6 +102,7 @@ export const portfolioData: PortfolioData = {
                 'A job application tracker with an AI resume analyzer and browser extension.',
             image: '/images/projects/jobtrackr.webp',
             imageAlt: 'JobTrackr application tracking dashboard preview',
+            live: 'https://jobtrackr-sglu.onrender.com/',
             description:
                 'Created a personal job tracking system for applications, statuses, notes, and follow-ups, with a browser extension for capturing job details and an AI resume analyzer that compares job descriptions for tailored recommendations.',
             stack: [
@@ -110,6 +113,20 @@ export const portfolioData: PortfolioData = {
                 'Gemini',
                 'PostgreSQL',
             ],
+        },
+        {
+            title: 'Cafe Website',
+            status: 'completed',
+            startDate: 'November 2026',
+            endDate: 'November 2026',
+            summary:
+                'A polished, responsive cafe website for exploring the menu, story, and contact details.',
+            image: '/images/projects/cafe-website.webp',
+            imageAlt: 'Oak and Honey Cafe website preview',
+            live: 'https://cafe-website-ruby-eight.vercel.app/',
+            description:
+                'Designed and developed a multi-page cafe website with shared navigation, responsive layouts, menu browsing, brand storytelling, and a contact experience tailored for desktop and mobile visitors.',
+            stack: ['HTML', 'CSS', 'JavaScript', 'Responsive Design', 'Vercel'],
         },
         {
             title: 'EZ Fitness Gym Management',

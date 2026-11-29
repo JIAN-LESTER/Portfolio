@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { CalendarRange, Clock3, ImageOff } from 'lucide-vue-next';
+import { ArrowUpRight, CalendarRange, Clock3, ImageOff } from 'lucide-vue-next';
 import { computed, onMounted } from 'vue';
 import type { ProjectItem } from '@/types/portfolio';
 
@@ -21,6 +21,12 @@ function isOngoing(project: ProjectItem) {
 function reportImageError(project: ProjectItem) {
     console.error(
         `[AllProjectsSection] Preview image for "${project.title}" failed to load.`,
+    );
+}
+
+function reportLiveProjectOpen(project: ProjectItem) {
+    console.info(
+        `[AllProjectsSection] Opened the live site for "${project.title}".`,
     );
 }
 
@@ -93,6 +99,18 @@ onMounted(() => {
                             <div class="project-details">
                                 <p class="project-summary">{{ project.summary }}</p>
                                 <p>{{ project.description }}</p>
+                                <a
+                                    v-if="project.live"
+                                    class="project-live-link"
+                                    :href="project.live"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    :aria-label="`View ${project.title} live site (opens in a new tab)`"
+                                    @click="reportLiveProjectOpen(project)"
+                                >
+                                    <span>View live site</span>
+                                    <ArrowUpRight :size="16" aria-hidden="true" />
+                                </a>
                                 <div class="stack-block">
                                     <span>Technology stack</span>
                                     <ul
@@ -368,6 +386,34 @@ onMounted(() => {
     margin-top: 1.8rem;
 }
 
+.project-live-link {
+    display: inline-flex;
+    width: fit-content;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: 0.45rem;
+    margin-top: 1.5rem;
+    padding: 0.65rem 0.85rem;
+    border: 1px solid rgb(245 166 35 / 0.42);
+    border-radius: 999px;
+    color: var(--paper);
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    text-decoration: none;
+    transition: border-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.project-live-link:hover {
+    border-color: var(--signal);
+    color: var(--signal);
+    transform: translateY(-2px);
+}
+
+.project-live-link:focus-visible {
+    outline: 2px solid var(--signal);
+    outline-offset: 3px;
+}
+
 .stack-block > span,
 .planned-stack > span {
     display: block;
@@ -517,6 +563,10 @@ onMounted(() => {
 
 @media (prefers-reduced-motion: reduce) {
     .project-section::before {
+        transition: none;
+    }
+
+    .project-live-link {
         transition: none;
     }
 }
