@@ -8,6 +8,7 @@ import Services from '@/pages/Services.vue';
 declare module 'vue-router' {
     interface RouteMeta {
         title: string;
+        description: string;
         sections: StageSection[];
     }
 }
@@ -20,6 +21,8 @@ const router = createRouter({
             component: Home,
             meta: {
                 title: 'Jian Lester Tabarno | Full Stack Developer',
+                description:
+                    'Jian Lester Tabarno is a full stack web and mobile developer building practical applications with Laravel, React, Flutter, and Node.js. Explore his work and services.',
                 sections: [
                     { id: 'hero', label: 'Home', slides: 1 },
                     { id: 'services', label: 'What I\nDo', slides: 1 },
@@ -36,6 +39,8 @@ const router = createRouter({
             component: About,
             meta: {
                 title: 'Jian Lester Tabarno | About Me',
+                description:
+                    'Learn about Jian Lester Tabarno, a full stack developer with experience in web and mobile development, software testing, and AI-powered applications.',
                 sections: [
                     { id: 'about-hero', label: 'About', slides: 1 },
                     { id: 'about-content', label: 'Introduction', slides: 1 },
@@ -52,6 +57,8 @@ const router = createRouter({
             component: Projects,
             meta: {
                 title: 'Jian Lester Tabarno | Projects',
+                description:
+                    'Explore Jian Lester Tabarno’s web, mobile, and AI projects, including support platforms, e-commerce systems, and student inquiry tools.',
                 sections: [
                     { id: 'projects', label: 'Projects', slides: 1 },
                     { id: 'footer', label: 'Footer', slides: 1 },
@@ -63,6 +70,8 @@ const router = createRouter({
             component: Services,
             meta: {
                 title: 'Jian Lester Tabarno | Services',
+                description:
+                    'Explore web development, mobile app development, UI design, and AI application services from full stack developer Jian Lester Tabarno.',
                 sections: [
                     { id: 'services', label: 'What I\nDo', slides: 1 },
                     { id: 'footer', label: 'Footer', slides: 1 },
