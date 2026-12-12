@@ -14,7 +14,7 @@ export const portfolioData: PortfolioData = {
         github: 'https://github.com/JIAN-LESTER',
         linkedin: 'https://www.linkedin.com/in/jian-lester-tabarno/',
         facebook: 'https://www.facebook.com/jian.lester.tabarno/',
-        website: 'https://jianlester.vercel.app',
+        website: 'https://jian-lester-tabarno.vercel.app',
         image: '/images/profile-transparent.webp',
         resumeUrl: '/images/Jian_Tabarno_Resume.pdf',
     },
